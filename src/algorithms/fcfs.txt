@@ -1,0 +1,9 @@
+1. The scheduler will measure Turnaround Time (Waiting Time + Burst Time), Waiting Time(Current Time - Arrival Time), 
+Response Time(Time when process arrives in Sim), Throughput(processes done vs time after each process completion), Context Switches
+2. The scheduler will load a certain amount of processes until its RAM limit is exceeded.
+3. The scheduler will only fetch other processes if ram is freed but in our case the process will
+   wait until sufficient ram is available to fetch next process.
+4. During a processing , the time will be skipped for implementation purposes. It is not 
+   role of the scheduler to update the number of processes it needs to process should be
+   handled by process.
+5. IO time will also be handled by a scheduler , adding to processing time.

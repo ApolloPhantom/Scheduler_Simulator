@@ -1,0 +1,19 @@
+1. Use event loop to simulate a System handling processes where each time sim starts,
+   it starts from timestep 0 until all processes are done or forcefully exited.
+2. Use a processes handler to load processes from a csv file which contains all types
+   of processes description including all their details. The role of the process handler
+   would be to introduce process to a target scheduler.
+3. During a sim, a user defined amount of processes can be kept in a waiting queue during 
+   scheduling. At first we will assume all processes are to done by one CPU. There will be
+   I/O time for processes demanding those.
+4. Schedulers like Round Robin, SJF , Priority Scheduling and Multi Level feedback Queue
+   will be implemented to schedule and execute.
+5. Metrics like Turnaround Time,Waiting Time,Response Time, Throughput and Context Switch count will be calculated.
+6. Eventually we will shift to a user defined multi core CPU to handle process parallel 
+   and include CPU Utilization time.
+7. Eventually a ML based Scheduler will be trained and tested on multiple CSV files which
+   will aim to be better than the above schedulers. It will then divert to Adaptive Learning
+   and Reinforcement Learning models.
+8. Except the ML, AL and RL parts which will be done with Python, everything else will be
+   done in Rust. The ML, AL and RL schedulers will also use Rust Event Simulation for 
+   implementation purposes.
